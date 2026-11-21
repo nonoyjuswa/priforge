@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "priforge"
+version = "0.1.0"
+description = "Synthetic ID/card composites, YOLO pre-labelling loop and dataset audit tools"
+requires-python = ">=3.9"
+dependencies = ["Pillow>=10.0", "opencv-python>=4.8", "numpy>=1.24"]
+
+[project.optional-dependencies]
+train = ["ultralytics>=8.3"]          # pulls in PyTorch (AGPL-3.0 licensed)
+convert = ["pillow-heif", "send2trash"]
+dev = ["pytest"]
+
+[project.scripts]
+priforge = "priforge.cli:main"
+
+[tool.setuptools]
+packages = ["priforge"]
