@@ -98,14 +98,14 @@ py -m priforge --version
 
 Everything lives in sub-folders of one data folder. Choose that folder in any of three ways:
 
-- Do nothing: a `data/` folder in the current directory is used.
+- Do nothing: a `data/` folder in the current directory is used (`priforge init` creates it).
 - Pass `--data-dir D:\my_project` to any command.
 - Set the `PRIFORGE_HOME` environment variable once (below).
 
 **Setting `PRIFORGE_HOME` once** (if you have not done this before). In a terminal:
 
 ```
-setx PRIFORGE_HOME "D:\my_project"
+setx PRIFORGE_HOME "D:\my_project"      (use your own folder)
 ```
 
 Then **close the terminal and open a new one** (in VS Code, close VS Code completely). The
@@ -141,6 +141,7 @@ Real-world object sizes come from the sub-folder or file name (for example `id`,
 ## Quick start
 
 ```
+priforge init                             # create the data folder and its sub-folders
 priforge frames clip.mp4 --seconds 1      # video -> background photos
 priforge inject                           # mark each tabletop once, then generate images
 priforge train                            # train on the synthetic images

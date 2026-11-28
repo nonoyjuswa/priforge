@@ -27,6 +27,7 @@ COMMANDS = {
     'label':   ('priforge.prelabel', 'add_label_arguments', 'cmd_label', 'draft YOLO labels for real images'),
     'audit':   ('priforge.audit', 'add_arguments', 'run', 'check image/label pairs, quarantine orphans'),
     'convert': ('priforge.convert', 'add_arguments', 'run', 'convert HEIC/PNG/... to JPG'),
+    'init':    ('priforge.init', 'add_arguments', 'run', 'create the data folder and its sub-folders'),
 }
 
 
