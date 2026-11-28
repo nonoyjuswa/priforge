@@ -3,6 +3,8 @@
 Turn a few photos and transparent mock-ups into thousands of labelled training images,
 then let a model draft the labels for your real photos so you only have to review them.
 
+**Case study:** [what problem this solved and the decisions behind it](docs/CASE_STUDY.md)
+
 I built these tools while preparing an object-detection dataset for a university thesis.
 This repo contains only the helper tools, not the thesis. Everything runs locally, so your
 images never leave your machine.
